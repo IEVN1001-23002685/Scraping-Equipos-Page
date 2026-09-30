@@ -4,3 +4,6 @@ token.json
 chrome-data/
 node_modules/
 app/ranking/
+.env
+.env.*
+*.log
